@@ -7,4 +7,4 @@
 - **Level:** Associate
 - **Issued:** December 16, 2026
 
-[View Certificate (PDF)](./PowerPoint 2019 Associate.pdf)
+[View Certificate (PDF)](./powerpoint2019associate.pdf)
